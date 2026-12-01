@@ -1,0 +1,32 @@
+QUESTION :- 4
+
+<p>Finish by building 'chipset_devices.txt' with at least five devices your chipset handles, such as the USB controller, SATA or NVMe controller, LAN, audio and SMBus, each with the bus it serves. Then add all Day 2 files to 'pc_hardware_passport' and submit. Hint: Windows `Get-PnpDevice -PresentOnly | Select-Object Class,FriendlyName`, Linux `lspci -nn`. Constraint: Do not install any driver or update tool.</p>
+
+
+USB                   Realtek USB 2.0 Card Reader
+HIDClass              Portable Device Control device
+SoftwareComponent     Intel(R) Dynamic Tuning Technology Device Extension Component
+MEDIA                 Realtek(R) Audio
+SCSIAdapter           Microsoft VHD Loopback Controller
+SoftwareComponent     Realtek Asio Component
+AudioProcessingObject Realtek Audio Effects Component
+System                Intel(R) SMBus - 51A3
+HIDClass              HID-compliant vendor-defined device
+Net                   Realtek PCIe GbE Family Controller
+PrintQueue            OneNote (Desktop) - Protected
+USB                   USB Root Hub (USB 3.0)
+System                Microsoft System Management BIOS Driver
+System                Motherboard resources
+HIDClass              HID-compliant system controller
+System                Intel(R) GNA Scoring Accelerator module
+PrintQueue            OneNote (Desktop)
+System                Plug and Play Software Device Enumerator
+HIDClass              HID-compliant system controller
+HIDClass              HID-compliant touch pad
+HIDClass              HID-compliant consumer control device
+System                Remote Desktop Device Redirector Bus
+HIDClass              USB Input Device
+Net                   WAN Miniport (IPv6)
+HIDClass              HID-compliant consumer control device
+Net                   WAN Miniport (L2TP)
+

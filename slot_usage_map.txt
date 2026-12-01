@@ -1,0 +1,33 @@
+QUESTION :- 3
+
+<p>Build 'slot_usage_map.txt' marking every RAM slot, M.2 slot, SATA port and PCIe slot your board has as used or free, with command output or the maker's manual page as evidence for each line. Hint: Task Manager's Memory tab shows 'Slots used'; `sudo dmidecode -t memory` marks empty slots 'No Module Installed'; `Get-PhysicalDisk` shows whether a drive is NVMe or SATA. Constraint: Write 'unknown' where software and the manual cannot tell you, and do not open a sealed laptop.</p>
+
+
+SLOT USAGE MAP
+
+Laptop: Acer Aspire Lite AL15-52H
+
+1. RAM SLOTS
+Total Slots: 8
+Used Slots: 4
+Free Slots: 4
+Evidence: Task Manager - Memory
+
+2. M.2 SLOTS
+ZIONGOLD ZGSNM2G30512
+MEDIA TYPE: SSD      
+BUSTYPE: NVMe    
+SIZE: 512110190592
+
+3. SATA PORTS
+SATA Port 1: Unknown
+Evidence: Acer official product specifications
+Reason: Exact SATA port availability not confirmed.
+
+4. PCIe SLOTS
+PCIe Expansion Slot 1: Unknown
+Evidence: Windows Device Manager
+Reason: Physical expansion slot availability
+could not be confirmed through software
+or manufacturer documentation.
+

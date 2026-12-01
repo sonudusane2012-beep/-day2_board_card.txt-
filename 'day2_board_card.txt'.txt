@@ -1,0 +1,24 @@
+Day 2 – Motherboard Information
+
+QUESTION :- 1
+<p>Pick up your 'pc_hardware_passport' folder and build 'day2_board_card.txt' giving your motherboard maker and model, form factor, chipset name, and BIOS or UEFI version and date. Take the chipset and form factor from the maker's public support page. Hint: Windows `Get-CimInstance Win32_BaseBoard` and `Win32_BIOS`, Linux `sudo dmidecode -t baseboard -t bios`; if you missed Day 1, create the folder first. Constraint: Do not open the PC for this task.</p>
+
+
+SM BIOS BIOS Version : ACER P21-B9
+Release Date       : 05-06-2026 05:30:00
+
+1. Laptop Brand: Acer
+2. Laptop Model: Aspire Lite AL15-52H
+3. Motherboard Manufacturer: Acer
+4. Motherboard Product: Aspire Lite AL15-52H
+5. Motherboard Version: ACER P21-B9
+6. Processor: Intel Core 5 210H
+7. Processor Cores: 8
+8. Logical Processors: 12
+9. Chipset: Not confirmed in official documentation
+10. Motherboard Form Factor: Laptop-specific motherboard (physical dimensions/standard not specified by Acer)
+11. BIOS Mode: UEFI
+12. Platform Role: Mobile
+
+Reference: Acer Official Product Support and System Information.
+
